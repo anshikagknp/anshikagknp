@@ -44,7 +44,6 @@
 <img src="https://img.shields.io/badge/Jupyter-0B0F14?style=flat-square&logo=jupyter&logoColor=10B981"/>
 <br/>
 <img src="https://img.shields.io/badge/MongoDB-0B0F14?style=flat-square&logo=mongodb&logoColor=6366F1"/>
-<img src="https://img.shields.io/badge/MySQL-0B0F14?style=flat-square&logo=mysql&logoColor=6366F1"/>
 <img src="https://img.shields.io/badge/PostgreSQL-0B0F14?style=flat-square&logo=postgresql&logoColor=10B981"/>
 <img src="https://img.shields.io/badge/Git-0B0F14?style=flat-square&logo=git&logoColor=6366F1"/>
 <img src="https://img.shields.io/badge/Vercel-0B0F14?style=flat-square&logo=vercel&logoColor=10B981"/>
