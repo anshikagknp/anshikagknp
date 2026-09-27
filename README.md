@@ -57,26 +57,11 @@
 </tr>
 
 <tr>
-<td valign="top" width="42%">
+<th colspan="2" width="100%">
 
-### <h4 align="left"> Github at a glance </h4>
-[![GitHub Streak](https://streak-stats.demolab.com?user=anshikagknp&theme=whatsapp-dark&hide_border=true&card_width=425&card_height=225)](https://git.io/streak-stats)
-</td>
-
-<td valign="top" width="58%">
-
-### <h4 align="left"> From my workshop </h4>
-
-**🔗 [FairShare — Expense Splitter](https://github.com/anshikagknp/fairshare-expense-splitter)**
-<br/>Full-stack expense-splitting app with a greedy debt-optimization algorithm
-
-**🔗 [Gender Sensitization Survey Analytics](https://github.com/anshikagknp/gender-sensitization-data-analysis)**
-<br/>End-to-end data pipeline — cleaning, EDA, and statistical analysis
-
-**🔗 [AnnAI — Workflow Automation SaaS](https://github.com/anshikagknp/ann-ai-saas)**
-<br/>AI-powered SaaS platform for automating workflows
-
-</td>
+### <h4 align="center"> Github at a glance </h4>
+[![GitHub Streak](https://streak-stats.demolab.com?user=anshikagknp&theme=whatsapp-dark&hide_border=true&card_width=425&card_height=150)](https://git.io/streak-stats)
+</th>
 </tr>
 
 <!-- <tr>
